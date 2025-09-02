@@ -1,1 +1,0 @@
-# QR_AR_Tipa_AIseedsProjectdiu7uq
